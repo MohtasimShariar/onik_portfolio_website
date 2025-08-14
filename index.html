@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Your Name — projects, publications, services, teaching, and contact." />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__text">Your Name</span>
+      </a>
+
+      <nav class="menu" aria-label="Primary">
+        <a class="link" href="#about">About</a>
+        <a class="link" href="#projects">Projects</a>
+        <a class="link" href="#publications">Publications</a>
+        <a class="link" href="#services">Services</a>
+        <a class="link" href="#teaching">Teaching</a>
+        <a class="link" href="#contact">Contact</a>
+      </nav>
+
+      <button class="burger" aria-label="Open menu" aria-controls="drawer" aria-expanded="false">☰</button>
+    </div>
+
+    <div class="drawer" id="drawer" role="dialog" aria-label="Mobile navigation">
+      <a class="drawer__link" href="#about">About</a>
+      <a class="drawer__link" href="#projects">Projects</a>
+      <a class="drawer__link" href="#publications">Publications</a>
+      <a class="drawer__link" href="#services">Services</a>
+      <a class="drawer__link" href="#teaching">Teaching</a>
+      <a class="drawer__link" href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero__wrap">
+        <div>
+          <div class="kicker">Portfolio</div>
+          <h1>Hello, I’m <span class="highlight">Your Name</span>.</h1>
+          <p class="lead">
+            I’m a <strong>[your role]</strong> focused on ethics-aware AI, HCI, and technology for social impact.
+          </p>
+          <div class="cta">
+            <a class="btn btn--primary" href="#projects">View Projects →</a>
+            <a class="btn btn--ghost" href="#contact">Get in Touch</a>
+          </div>
+          <div class="chips mt-2">
+            <span class="badge">JavaScript</span>
+            <span class="badge">HCI</span>
+            <span class="badge">AI Ethics</span>
+            <span class="badge">VR/AR</span>
+          </div>
+        </div>
+
+        <div class="portrait reveal">
+          <img class="portrait__img" src="https://images.unsplash.com/photo-1527980965255-d3b416303d12" alt="Portrait placeholder">
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">About Me</h2>
+          <p class="section__desc">I’m based in [City]. I build humane, accessible products and teach modern HCI & AI ethics.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card reveal">
+            <span class="badge">Focus</span>
+            <h3>Ethical AI Design</h3>
+            <p>Building systems that respect diversity & values.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="badge">Now</span>
+            <h3>Assistant Professor</h3>
+            <p>Researching ethics-aware design & governance.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="badge">Previously</span>
+            <h3>Ph.D. in CS</h3>
+            <p>Explored privacy and technology in communities.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Projects</h2>
+          <p class="section__desc">A selection of recent work.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card reveal">
+            <span class="badge">VR/AR</span>
+            <h3>Cohabitant</h3>
+            <p>An AR/VR experience for interfaith dialogue.</p>
+            <a class="btn mt-1" href="#" aria-label="Open Cohabitant case study">Case Study</a>
+          </article>
+
+          <article class="card reveal">
+            <span class="badge">LLMs</span>
+            <h3>Venting Machine</h3>
+            <p>AI tool for emotion regulation & journaling.</p>
+            <a class="btn mt-1" href="#" aria-label="Open Venting Machine details">Read More</a>
+          </article>
+
+          <article class="card reveal">
+            <span class="badge">AI Ethics</span>
+            <h3>Faith & AI Harms</h3>
+            <p>Interventions to mitigate belief-based harms.</p>
+            <a class="btn mt-1" href="#" aria-label="Open paper">Paper</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Publications</h2>
+          <p class="section__desc">Selected peer-reviewed work.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="pub reveal">
+            <h3>Big Data & AI in the Global South <small>— FAccT 2022</small></h3>
+            <p class="muted">Your Name, Co-authors</p>
+          </div>
+
+          <div class="pub reveal">
+            <h3>Privacy in Pious Communities <small>— COMPASS 2021</small></h3>
+            <p class="muted">Your Name, Co-authors</p>
+          </div>
+
+          <div class="pub reveal">
+            <h3>Smartphone Recycling Ambivalence <small>— DIS 2019</small></h3>
+            <p class="muted">Your Name, Co-authors</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Services</h2>
+          <p class="section__desc">How I collaborate: speak, teach, advise.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card reveal">
+            <h3>Invited Talks</h3>
+            <p>Keynotes on ethical design & pluralism.</p>
+          </article>
+
+          <article class="card reveal">
+            <h3>Workshops</h3>
+            <p>Hands-on sessions on AI ethics by design.</p>
+          </article>
+
+          <article class="card reveal">
+            <h3>Advisory</h3>
+            <p>Consulting on AI governance & oversight.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teaching -->
+    <section id="teaching">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Teaching</h2>
+          <p class="section__desc">Courses & mentorship I lead.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card reveal">
+            <span class="badge">Course</span>
+            <h3>Computational Thinking</h3>
+            <p>Data structures & problem-solving foundations.</p>
+            <a class="btn mt-1" href="#">Syllabus</a>
+          </article>
+
+          <article class="card reveal">
+            <span class="badge">Mentoring</span>
+            <h3>Graduate Projects</h3>
+            <p>Supervising impactful HCI & AI research.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="badge">Reading</span>
+            <h3>Community Seminar</h3>
+            <p>Monthly group on AI & society.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Contact</h2>
+          <p class="section__desc">Reach out—I'd love to connect!</p>
+        </div>
+
+        <form class="grid" onsubmit="event.preventDefault(); alert('Thanks—message sent (demo).');">
+          <div class="card formfield" style="grid-column: span 6;">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Your Name" />
+          </div>
+
+          <div class="card formfield" style="grid-column: span 6;">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
+          </div>
+
+          <div class="card formfield" style="grid-column: span 12;">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required placeholder="Tell me about your project..."></textarea>
+            <button class="btn btn--primary mt-2" type="submit">Send Message</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> Your Name</span>
+      <a class="right" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <a href="#top" class="top-link" aria-label="Back to top">↑</a>
+  <script src="scripts.js"></script>
+</body>
+</html>
